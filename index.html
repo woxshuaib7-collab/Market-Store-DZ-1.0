@@ -64,7 +64,6 @@
 <script type="module">
   // استيراد المكتبات اللازمة
   import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
-  import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
   import { getStorage, ref, uploadBytes, getDownloadURL } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-storage.js";
 
   // إعداداتك الخاصة التي أرسلتها للتو
@@ -81,8 +80,6 @@
   // تهيئة النظام
   const app = initializeApp(firebaseConfig);
   const db = getFirestore(app);
-  const storage = getStorage(app);
-
   // جعل دالة الإرسال تعمل مع الأزرار
   window.finishOrder = async function() {
       const file = document.getElementById('pReceipt').files[0];
